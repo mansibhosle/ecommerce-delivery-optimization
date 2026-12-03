@@ -7,8 +7,9 @@ st.set_page_config(page_title="Delivery Intelligence",layout="wide")
 st.title("E-Commerce Delivery Intelligence")
 st.caption("Synthetic portfolio demonstration | not original benchmark results")
 if not (root/"data/metrics.json").exists():
-    st.info("Run python run.py first.")
-    st.stop()
+    from run import main
+    with st.spinner("Generating synthetic demonstration data"):
+        main()
 m=json.loads((root/"data/metrics.json").read_text())
 df=pd.read_csv(root/"data/predictions.csv")
 a,b,c,d=st.columns(4)
