@@ -42,3 +42,14 @@ Synthetic orders and simplified delivery assumptions; no customer information, l
 [![CI](https://github.com/mansibhosle/ecommerce-delivery-optimization/actions/workflows/demo.yml/badge.svg)](https://github.com/mansibhosle/ecommerce-delivery-optimization/actions/workflows/demo.yml)
 
 The Streamlit app initializes synthetic outputs on first launch. For a clean local run, use `python run.py` and `python -m unittest test_demo`. Generated outputs are demonstration results, not original project evidence.
+
+## Original academic project results (resume-reported)
+
+Source: Mansi Bhosle's AI/Data Engineer resume, provided by the project owner. These are historical claims from the original academic work, not measurements produced by the current GitHub demo. They have not been independently reproduced or verified.
+
+| Metric | Original resume-reported result |
+|---|---:|
+| Late-delivery classification accuracy | 85% |
+| Delivery-time regression MAE | 1.5 days |
+
+The original project used XGBoost classification and regression, K-Means route clustering, and Streamlit. The original dataset, split, model artifacts and evaluation logs have not been supplied for verification.
