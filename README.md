@@ -53,3 +53,16 @@ Source: Mansi Bhosle's AI/Data Engineer resume, provided by the project owner. T
 | Delivery-time regression MAE | 1.5 days |
 
 The original project used XGBoost classification and regression, K-Means route clustering, and Streamlit. The original dataset, split, model artifacts and evaluation logs have not been supplied for verification.
+
+### Metric calculation guide
+
+| Metric | Calculation |
+|---|---|
+| Classification accuracy | (True positives + true negatives) / total classified orders × 100 |
+| Regression MAE | Sum of absolute differences between predicted and actual delivery days / number of evaluated orders |
+
+The historical 85% accuracy and 1.5-day MAE require the original holdout predictions, labels, classification threshold and split definition. Do not infer the original sample count or confusion matrix from these rounded scores.
+
+Run python run.py and python -m unittest test_demo to produce new synthetic results. Inspect data/predictions.csv, data/metrics.json, assets/eta-preview.png and assets/cluster-preview.png. The demonstration additionally reports F1 and ROC AUC; those are not historical metrics.
+
+**Evidence needed:** original dataset version, holdout labels and predictions, training configuration, classification threshold and evaluation report.
