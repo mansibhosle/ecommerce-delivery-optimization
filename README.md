@@ -36,3 +36,9 @@ Generated CSV, metrics JSON and PNG charts are saved under data/ and assets/. Th
 
 ## Limitations
 Synthetic orders and simplified delivery assumptions; no customer information, live carrier feeds, production deployment or independently validated original benchmarks.
+
+
+## Verification and dashboard
+[![CI](https://github.com/mansibhosle/ecommerce-delivery-optimization/actions/workflows/demo.yml/badge.svg)](https://github.com/mansibhosle/ecommerce-delivery-optimization/actions/workflows/demo.yml)
+
+The Streamlit app initializes synthetic outputs on first launch. For a clean local run, use `python run.py` and `python -m unittest test_demo`. Generated outputs are demonstration results, not original project evidence.
